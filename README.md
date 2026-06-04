@@ -1,0 +1,1 @@
+Qrscanner2 is upgraded version of the previous QR scanner/decoder. It can now use CV to read real time QR codes and decode them, since camera not available added a mock camera to test it (also has code incase a real camera is invovled). It also has a dashboard which displays crucial information along with the QR its decoding and stores in a csv.
